@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://bb0lwhu2fdpu8"]
+
+[ext_resource type="Texture2D" uid="uid://dg3ydqhemqo4g" path="res://cry-small.png" id="1_3mio3"]
+[ext_resource type="Script" uid="uid://b4a0j1b8k8d20" path="res://breakout/cryanoid.gd" id="1_7be5b"]
+[ext_resource type="PackedScene" uid="uid://8dvsqgjo6kxc" path="res://breakout/bat.tscn" id="1_yug7e"]
+[ext_resource type="PackedScene" uid="uid://bqe78d38b00h3" path="res://breakout/ball.tscn" id="2_g2rm4"]
+[ext_resource type="PackedScene" uid="uid://dtreen0u7qamd" path="res://breakout/block.tscn" id="3_wmo84"]
+
+[node name="Cryanoid" type="Node" unique_id=314709261]
+script = ExtResource("1_7be5b")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2109100987]
+modulate = Color(0.31076503, 0.310765, 0.310765, 0.3764706)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3mio3")
+stretch_mode = 1
+
+[node name="Bat" parent="." unique_id=1890042147 instance=ExtResource("1_yug7e")]
+position = Vector2(588, 594)
+
+[node name="Ball" parent="." unique_id=1812947709 instance=ExtResource("2_g2rm4")]
+position = Vector2(575, 331)
+
+[node name="Block" parent="." unique_id=1260900583 instance=ExtResource("3_wmo84")]
+position = Vector2(120, 72)
+
+[node name="Block2" parent="." unique_id=1192751765 instance=ExtResource("3_wmo84")]
+position = Vector2(272, 72)
+
+[node name="Block3" parent="." unique_id=1676278141 instance=ExtResource("3_wmo84")]
+position = Vector2(424, 72)
+
+[node name="Block4" parent="." unique_id=827017000 instance=ExtResource("3_wmo84")]
+position = Vector2(576, 72)
+
+[node name="Block5" parent="." unique_id=1331541040 instance=ExtResource("3_wmo84")]
+position = Vector2(728, 72)
+
+[node name="Block6" parent="." unique_id=1756497312 instance=ExtResource("3_wmo84")]
+position = Vector2(880, 72)
+
+[node name="Block7" parent="." unique_id=75251179 instance=ExtResource("3_wmo84")]
+position = Vector2(1032, 72)
+
+[node name="Block8" parent="." unique_id=597719211 instance=ExtResource("3_wmo84")]
+position = Vector2(192, 128)
+
+[node name="Block9" parent="." unique_id=1558055079 instance=ExtResource("3_wmo84")]
+position = Vector2(344, 128)
+
+[node name="Block10" parent="." unique_id=1108239588 instance=ExtResource("3_wmo84")]
+position = Vector2(496, 128)
+
+[node name="Block11" parent="." unique_id=1850937663 instance=ExtResource("3_wmo84")]
+position = Vector2(648, 128)
+
+[node name="Block12" parent="." unique_id=635240859 instance=ExtResource("3_wmo84")]
+position = Vector2(800, 128)
+
+[node name="Block13" parent="." unique_id=126279886 instance=ExtResource("3_wmo84")]
+position = Vector2(952, 128)
+
+[node name="Block14" parent="." unique_id=289497185 instance=ExtResource("3_wmo84")]
+position = Vector2(120, 184)
+
+[node name="Block15" parent="." unique_id=81134584 instance=ExtResource("3_wmo84")]
+position = Vector2(272, 184)
+
+[node name="Block16" parent="." unique_id=1964218938 instance=ExtResource("3_wmo84")]
+position = Vector2(424, 184)
+
+[node name="Block17" parent="." unique_id=630409640 instance=ExtResource("3_wmo84")]
+position = Vector2(576, 184)
+
+[node name="Block18" parent="." unique_id=737711585 instance=ExtResource("3_wmo84")]
+position = Vector2(728, 184)
+
+[node name="Block19" parent="." unique_id=700349241 instance=ExtResource("3_wmo84")]
+position = Vector2(880, 184)
+
+[node name="Block20" parent="." unique_id=458169473 instance=ExtResource("3_wmo84")]
+position = Vector2(1032, 184)
+
+[node name="Block21" parent="." unique_id=1955272754 instance=ExtResource("3_wmo84")]
+position = Vector2(192, 240)
+
+[node name="Block22" parent="." unique_id=1200240100 instance=ExtResource("3_wmo84")]
+position = Vector2(344, 240)
+
+[node name="Block23" parent="." unique_id=2075208971 instance=ExtResource("3_wmo84")]
+position = Vector2(496, 240)
+
+[node name="Block24" parent="." unique_id=725237085 instance=ExtResource("3_wmo84")]
+position = Vector2(648, 240)
+
+[node name="Block25" parent="." unique_id=1456389622 instance=ExtResource("3_wmo84")]
+position = Vector2(800, 240)
+
+[node name="Block26" parent="." unique_id=694435950 instance=ExtResource("3_wmo84")]
+position = Vector2(952, 240)
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=2063644150]
+color = Color(0.667609, 0.5585475, 0.20084268, 1)
+polygon = PackedVector2Array(0, 0, 1152, 0, 1152, 648, 1128, 648, 1128, 24, 32, 24, 32, 648, 0, 648)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1885325412]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=378015079]
+polygon = PackedVector2Array(0, 0, 1152, 0, 1152, 648, 1128, 648, 1128, 24, 32, 24, 32, 648, 0, 648)

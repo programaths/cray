@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://1w1lcf2b3vmw"]
+
+[ext_resource type="Script" uid="uid://qljapg7u8khj" path="res://invader/enemy.gd" id="1_5g44o"]
+[ext_resource type="Texture2D" uid="uid://cuaadj2g66bhw" path="res://cry.png" id="1_7rki6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eanr1"]
+radius = 48.0
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1436443132 groups=["enemy"]]
+script = ExtResource("1_5g44o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1097583469]
+self_modulate = Color(0.684215, 0.19167072, 0.22776255, 1)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_7rki6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=844882912]
+shape = SubResource("CircleShape2D_eanr1")

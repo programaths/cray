@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://fuvjjn7isgqq"]
+
+[ext_resource type="PackedScene" uid="uid://1w1lcf2b3vmw" path="res://invader/enemy.tscn" id="1_3okbb"]
+[ext_resource type="Script" uid="uid://cxdpvjohpthjb" path="res://invader/cryvader.gd" id="1_6xjfj"]
+[ext_resource type="PackedScene" uid="uid://dk6k1jwgijlva" path="res://invader/vessel.tscn" id="3_d3ejd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eanr1"]
+size = Vector2(64, 200)
+
+[node name="Cryvader" type="Node" unique_id=1610445813]
+script = ExtResource("1_6xjfj")
+metadata/_edit_vertical_guides_ = [1152.0]
+
+[node name="Enemy2" parent="." unique_id=1165587521 instance=ExtResource("1_3okbb")]
+position = Vector2(172, 72)
+
+[node name="Enemy3" parent="." unique_id=1478787039 instance=ExtResource("1_3okbb")]
+position = Vector2(292, 72)
+
+[node name="Enemy4" parent="." unique_id=1626070412 instance=ExtResource("1_3okbb")]
+position = Vector2(404, 72)
+
+[node name="Enemy5" parent="." unique_id=750031959 instance=ExtResource("1_3okbb")]
+position = Vector2(524, 72)
+
+[node name="Enemy6" parent="." unique_id=1194415988 instance=ExtResource("1_3okbb")]
+position = Vector2(636, 72)
+
+[node name="Enemy7" parent="." unique_id=899871969 instance=ExtResource("1_3okbb")]
+position = Vector2(756, 72)
+
+[node name="Enemy8" parent="." unique_id=253968617 instance=ExtResource("1_3okbb")]
+position = Vector2(868, 72)
+
+[node name="Enemy9" parent="." unique_id=1685915906 instance=ExtResource("1_3okbb")]
+position = Vector2(980, 72)
+
+[node name="Enemy11" parent="." unique_id=1037091814 instance=ExtResource("1_3okbb")]
+position = Vector2(172, 184)
+
+[node name="Enemy12" parent="." unique_id=256742105 instance=ExtResource("1_3okbb")]
+position = Vector2(292, 184)
+
+[node name="Enemy13" parent="." unique_id=95196334 instance=ExtResource("1_3okbb")]
+position = Vector2(404, 184)
+
+[node name="Enemy14" parent="." unique_id=91698006 instance=ExtResource("1_3okbb")]
+position = Vector2(524, 184)
+
+[node name="Enemy15" parent="." unique_id=1506181267 instance=ExtResource("1_3okbb")]
+position = Vector2(636, 184)
+
+[node name="Enemy16" parent="." unique_id=6300000 instance=ExtResource("1_3okbb")]
+position = Vector2(756, 184)
+
+[node name="Enemy17" parent="." unique_id=1978859277 instance=ExtResource("1_3okbb")]
+position = Vector2(868, 184)
+
+[node name="Enemy18" parent="." unique_id=442774978 instance=ExtResource("1_3okbb")]
+position = Vector2(980, 184)
+
+[node name="Enemy20" parent="." unique_id=1741966498 instance=ExtResource("1_3okbb")]
+position = Vector2(172, 296)
+
+[node name="Enemy21" parent="." unique_id=364912062 instance=ExtResource("1_3okbb")]
+position = Vector2(292, 296)
+
+[node name="Enemy22" parent="." unique_id=861788519 instance=ExtResource("1_3okbb")]
+position = Vector2(404, 296)
+
+[node name="Enemy23" parent="." unique_id=584113089 instance=ExtResource("1_3okbb")]
+position = Vector2(524, 296)
+
+[node name="Enemy24" parent="." unique_id=939180804 instance=ExtResource("1_3okbb")]
+position = Vector2(636, 296)
+
+[node name="Enemy25" parent="." unique_id=100906520 instance=ExtResource("1_3okbb")]
+position = Vector2(756, 296)
+
+[node name="Enemy26" parent="." unique_id=28161119 instance=ExtResource("1_3okbb")]
+position = Vector2(868, 296)
+
+[node name="Enemy27" parent="." unique_id=1149852985 instance=ExtResource("1_3okbb")]
+position = Vector2(980, 296)
+
+[node name="Timer" type="Timer" parent="." unique_id=1494605253]
+wait_time = 2.0
+autostart = true
+
+[node name="Vessel" parent="." unique_id=176018592 instance=ExtResource("3_d3ejd")]
+position = Vector2(576, 544)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1692087969]
+position = Vector2(-24, 496)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=127860687]
+position = Vector2(-8, 52)
+shape = SubResource("RectangleShape2D_eanr1")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=132390271]
+position = Vector2(1208, 48)
+shape = SubResource("RectangleShape2D_eanr1")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="shoot" from="Vessel" to="." method="_on_vessel_shoot"]

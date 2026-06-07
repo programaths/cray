@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://duxjwpflcbavt"]
+
+[ext_resource type="Script" uid="uid://dbxj1hm5mwfsw" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://cuaadj2g66bhw" path="res://cry.png" id="1_ig7tw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s5rqk"]
+atlas = ExtResource("1_ig7tw")
+
+[node name="Control" type="Control" unique_id=1010853456]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0xm2m")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=751777435]
+self_modulate = Color(1, 1, 1, 0.0627451)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_s5rqk")
+stretch_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1381902450]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=226864311]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer" unique_id=467732949]
+layout_mode = 2
+texture = ExtResource("1_ig7tw")
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2037792507]
+layout_mode = 2
+text = "Cry"
+icon = ExtResource("1_ig7tw")
+expand_icon = true
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]

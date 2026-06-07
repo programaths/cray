@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dk6k1jwgijlva"]
+
+[ext_resource type="Texture2D" uid="uid://cuaadj2g66bhw" path="res://cry.png" id="1_l4frt"]
+[ext_resource type="Script" uid="uid://cpf5drlk5bjah" path="res://invader/vessel.gd" id="1_qbg4y"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eanr1"]
+radius = 50.596443
+
+[node name="Vessel" type="CharacterBody2D" unique_id=176018592]
+script = ExtResource("1_qbg4y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1909483779]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_l4frt")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=156013919]
+position = Vector2(-40, 48.625)
+scale = Vector2(0.125, 0.4326484)
+texture = ExtResource("1_l4frt")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=564666136]
+position = Vector2(40, 48.000004)
+scale = Vector2(0.125, 0.4326484)
+texture = ExtResource("1_l4frt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1554328352]
+shape = SubResource("CircleShape2D_eanr1")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1921372736]
+position = Vector2(0, -80)

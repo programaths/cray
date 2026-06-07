@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://8dvsqgjo6kxc"]
+
+[ext_resource type="Script" uid="uid://c2kt8bymi74h6" path="res://breakout/bat.gd" id="1_27ssn"]
+[ext_resource type="Texture2D" uid="uid://cuaadj2g66bhw" path="res://cry.png" id="1_vbsfy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eanr1"]
+size = Vector2(256, 64)
+
+[node name="Bat" type="CharacterBody2D" unique_id=1890042147 groups=["bat"]]
+script = ExtResource("1_27ssn")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=284650696]
+color = Color(1, 0.8257434, 0.37114656, 1)
+polygon = PackedVector2Array(-128, -32, 128, -32, 128, 32, -128, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1054871630]
+shape = SubResource("RectangleShape2D_eanr1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1157154043]
+texture_repeat = 2
+scale = Vector2(0.315, 0.315)
+texture = ExtResource("1_vbsfy")
+region_enabled = true
+region_rect = Rect2(0, 2, 752, 219)

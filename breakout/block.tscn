@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dtreen0u7qamd"]
+
+[ext_resource type="Script" uid="uid://ck3s5dgapoa5t" path="res://breakout/block.gd" id="1_hlnkx"]
+[ext_resource type="Texture2D" uid="uid://cuaadj2g66bhw" path="res://cry.png" id="1_vo8na"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eanr1"]
+size = Vector2(144, 48)
+
+[node name="Block" type="StaticBody2D" unique_id=1260900583 groups=["block"]]
+script = ExtResource("1_hlnkx")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=637411829]
+color = Color(0, 0.46485764, 0.6408918, 1)
+polygon = PackedVector2Array(-72, 24, -72, -24, 72, -24, 72, 24)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1338963604]
+scale = Vector2(0.7265625, 0.19406393)
+texture = ExtResource("1_vo8na")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1055650969]
+shape = SubResource("RectangleShape2D_eanr1")
